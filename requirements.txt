@@ -1,0 +1,6 @@
+streamlit
+reportlab
+qrcode
+pillow
+numpy
+pandas
